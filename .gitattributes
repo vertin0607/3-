@@ -1,0 +1,4 @@
+*.MP4 filter=lfs diff=lfs merge=lfs -text
+*.LRF filter=lfs diff=lfs merge=lfs -text
+*.lrf filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
