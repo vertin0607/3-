@@ -14,4 +14,4 @@ copy /b muzhai-library-sources.zip.001+muzhai-library-sources.zip.002+muzhai-lib
 
 拼好的文件应是 5,641,705,827 字节。解压后根目录是 `木斋图书馆_重建原始资料`，其中有 `航拍视频`、`航拍随附图像`、`补拍` 和 `文件清单.txt`。
 
-发布页：https://github.com/vertin0607/muzhai-library-reconstruction-sources/releases
+发布页：https://github.com/vertin0607/3-/releases
