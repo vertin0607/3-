@@ -2,3 +2,5 @@
 *.LRF filter=lfs diff=lfs merge=lfs -text
 *.lrf filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+航拍视频/*.OSV.001 filter=lfs diff=lfs merge=lfs -text
+航拍视频/*.OSV.002 filter=lfs diff=lfs merge=lfs -text
